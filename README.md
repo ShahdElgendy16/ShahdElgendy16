@@ -6,11 +6,8 @@ I build with React and am expanding into Node.js backend development. I'm a back
 
 ## Featured projects
 
-- **Clinic Appointment System** — appointment management built with Node.js, Express, and MongoDB
-- **E-commerce** — React e-commerce frontend built with Vite
-- **Rest Countries** — React app for exploring country data with the REST Countries API
-- **URL Shortener** — URL shortener built with Node.js, Express, and MongoDB
-- **Chef Recipes** — Laravel recipe management app — [live demo](https://chef-recipes-shahd.vercel.app/)
-- **Dashboard** — React admin dashboard — [live demo](https://shahdelgendy16.github.io/Dashboard/)
-
-Live demos: [E-commerce](https://shahdelgendy16.github.io/e-commerce/) · [Dashboard](https://shahdelgendy16.github.io/Dashboard/) · [Chef Recipes](https://chef-recipes-shahd.vercel.app/)
+- **[E-commerce](https://github.com/ShahdElgendy16/e-commerce)** — React e-commerce frontend built with Vite · [Live Demo](https://shahdelgendy16.github.io/e-commerce/)
+- **[Dashboard](https://github.com/ShahdElgendy16/Dashboard)** — React admin dashboard built with Vite and Material UI · [Live Demo](https://shahdelgendy16.github.io/Dashboard/)
+- **[Chef Recipes](https://github.com/ShahdElgendy16/Chef_recipes)** — Laravel recipe management app · [Live Demo](https://chef-recipes-shahd.vercel.app/)
+- **[Clinic Appointment System](https://github.com/ShahdElgendy16/ClincAppointementSystem)** — appointment management built with Node.js, Express, and MongoDB
+- **[URL Shortener](https://github.com/ShahdElgendy16/URLShortnerProject)** — URL shortener built with Node.js, Express, and MongoDB
