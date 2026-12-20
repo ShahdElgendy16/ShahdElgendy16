@@ -1,6 +1,6 @@
 # Hi, I'm Shahd Elgendy
 
-🌐 **Portfolio:** [shahdelgendy16.github.io](https://shahdelgendy16.github.io/) · 💼 **LinkedIn:** [linkedin.com/in/shahd-elgendy-7b9a0a293](https://www.linkedin.com/in/shahd-elgendy-7b9a0a293)
+[Portfolio](https://shahdelgendy16.github.io/) · [LinkedIn](https://www.linkedin.com/in/shahd-elgendy-7b9a0a293) · [Shahdelgendy062@gmail.com](mailto:shahdelgendy062@gmail.com)
 
 Computer Science senior at Tanta University and a Frontend intern at CodeAlpha. I'm also a DEPI graduate.
 
