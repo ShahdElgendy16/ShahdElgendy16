@@ -1,13 +1,12 @@
 # Hi, I'm Shahd Elgendy
 
-[Portfolio](https://shahdelgendy16.github.io/) · [LinkedIn](https://www.linkedin.com/in/shahd-elgendy-7b9a0a293) · [Shahdelgendy062@gmail.com](mailto:shahdelgendy062@gmail.com)
+[Portfolio](https://shahdelgendy16.github.io/) · [LinkedIn](https://www.linkedin.com/in/shahd-elgendy-7b9a0a293) · [CV](https://shahdelgendy16.github.io/Shahd-Elgendy-CV.pdf) · [Shahdelgendy062@gmail.com](mailto:shahdelgendy062@gmail.com)
 
-Computer Science senior at Tanta University and a Frontend intern at CodeAlpha. I'm also a DEPI graduate.
-
-I build with React and am expanding into Node.js backend development. I'm a backend contributor to Argos, my graduation project.
+React.js & Node.js Developer. Computer Science senior at Tanta University, Frontend intern at CodeAlpha, and DEPI graduate. I'm a backend contributor to Argos, my graduation project.
 
 ## Featured projects
 
+- **[IWMS](https://github.com/Mostafa1Elgamal/IWMS)** — Integrated Workshop Management System, a seven-person team project (React, TypeScript, Express). I worked on the frontend, connecting the UI to the backend APIs, and on documentation and UML. [LinkedIn post](https://www.linkedin.com/posts/mostafa0elgamal_iwms-documentation-and-the-test-ugcPost-7459340803795197952-ZQHw/)
 - **[E-commerce](https://github.com/ShahdElgendy16/e-commerce)** — React e-commerce frontend built with Vite · [Live Demo](https://shahdelgendy16.github.io/e-commerce/)
 - **[Dashboard](https://github.com/ShahdElgendy16/Dashboard)** — React admin dashboard built with Vite and Material UI · [Live Demo](https://shahdelgendy16.github.io/Dashboard/)
 - **[Chef Recipes](https://github.com/ShahdElgendy16/Chef_recipes)** — Laravel recipe management app · [Live Demo](https://chef-recipes-shahd.vercel.app/)
