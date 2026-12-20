@@ -2,7 +2,7 @@
 
 **React.js & Node.js Developer** · Computer Science senior at Tanta University (Faculty of Computers and Information) · Frontend intern at CodeAlpha · DEPI graduate · Backend contributor to Argos, my graduation project.
 
-[Portfolio](https://shahdelgendy16.github.io/) · [CV](https://shahdelgendy16.github.io/Shahd-Elgendy-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/shahd-elgendy-7b9a0a293) · [Shahdelgendy062@gmail.com](mailto:shahdelgendy062@gmail.com)
+[Portfolio](https://shahdelgendy16.github.io/) · [CV](https://shahdelgendy16.github.io/Shahd-Elgendy-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/shahd-elgendy) · [Shahdelgendy062@gmail.com](mailto:shahdelgendy062@gmail.com)
 
 ## Featured projects
 
@@ -26,6 +26,6 @@
 - **Web Development using React JS** — Information Technology Institute (ITI), 144 hours, Aug – Sep 2026
 - **Business English Track, Round 2** — Berlitz Egypt · MCIT / DEPI, Nov 2024 – May 2025
 - **Freelancing Basics** — Mahara-Tech, Aug 2026
-- **Laravel Certificate** — credential listed on [LinkedIn](https://www.linkedin.com/in/shahd-elgendy-7b9a0a293)
+- **Laravel Certificate** — credential listed on [LinkedIn](https://www.linkedin.com/in/shahd-elgendy)
 
 Certificate images are in the [portfolio certificates section](https://shahdelgendy16.github.io/#certificates).
