@@ -1,12 +1,20 @@
-# Hi, I'm Shahd Elgendy
+<div align="center">
 
-**React.js & Node.js Developer**
+# Shahd Elgendy
 
-Computer Science senior at Tanta University (Faculty of Computers and Information), Frontend intern at CodeAlpha, and DEPI graduate. I build web interfaces with React and APIs with Node.js and Express.
+### React.js & Node.js Developer
+
+Computer Science senior · Frontend intern at CodeAlpha · DEPI graduate
+
+</div>
+
+## About me
+
+I'm a Computer Science senior at Tanta University (Faculty of Computers and Information). I build web interfaces with React and APIs with Node.js and Express, and I trained through DEPI and ITI programs in React, PHP/Laravel, and full-stack web development.
 
 [Portfolio](https://shahdelgendy16.github.io/) · [CV](https://shahdelgendy16.github.io/Shahd-Elgendy-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/shahd-elgendy) · [Shahdelgendy062@gmail.com](mailto:Shahdelgendy062@gmail.com)
 
-## Currently
+## What I'm working on now
 
 - Building the Node.js backend of **Argos**, my graduation project, with my team.
 - Frontend intern at **CodeAlpha**.
@@ -21,13 +29,13 @@ Computer Science senior at Tanta University (Faculty of Computers and Informatio
 
 [E-commerce](https://github.com/ShahdElgendy16/e-commerce) ([demo](https://shahdelgendy16.github.io/e-commerce/)) · [Dashboard](https://github.com/ShahdElgendy16/Dashboard) ([demo](https://shahdelgendy16.github.io/Dashboard/)) · [Chef Recipes](https://github.com/ShahdElgendy16/Chef_recipes) ([demo](https://chef-recipes-shahd.vercel.app/)) · [URL Shortener](https://github.com/ShahdElgendy16/URLShortnerProject) · [Laboratory Management System](https://www.linkedin.com/posts/shahd-elgendy-7b9a0a293_ugcPost-7278055783366316034-cHUP/)
 
-## Skills
+## My skills
 
 - **Frontend:** React, JavaScript, HTML & CSS, Bootstrap, Material UI, Vite
 - **Backend & data:** Node.js, Express, MongoDB & Mongoose, MySQL, Laravel / PHP
 - **Tools & APIs:** Git & GitHub, REST APIs, Zod, Joi validation
 
-## Certificates
+## Courses & certificates
 
 - **React Frontend Web Developer** — DEPI, Nov 2024 – May 2025
 - **Web Development using React JS** — ITI, 144 hours, Aug – Sep 2026
