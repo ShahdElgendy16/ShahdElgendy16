@@ -7,7 +7,7 @@
 ## Featured projects
 
 - **[IWMS](https://github.com/ShahdElgendy16/IWMS)** — Integrated Workshop Management System for a glass workshop: sales, inventory, production and accounting across five role-based dashboards. Seven-person team project (React, TypeScript, Express); I worked on the frontend, connecting the UI to the backend APIs, and documentation/UML. [Live Demo](https://iwms-workshop.vercel.app/) · [Team repository](https://github.com/Mostafa1Elgamal/IWMS) · [LinkedIn post](https://www.linkedin.com/posts/mostafa0elgamal_iwms-documentation-and-the-test-ugcPost-7459340803795197952-ZQHw/)
-- **[Clinic Appointment System](https://github.com/ShahdElgendy16/ClincAppointementSystem)** — appointment management built with Node.js, Express, and MongoDB. [Live Demo](https://clinic-appointment-shahd.vercel.app/)
+- **[Clinic Appointment System](https://github.com/ShahdElgendy16/ClinicAppointmentSystem)** — appointment management built with Node.js, Express, and MongoDB. [Live Demo](https://clinic-appointment-shahd.vercel.app/)
 - **[E-commerce](https://github.com/ShahdElgendy16/e-commerce)** — React e-commerce frontend built with Vite. [Live Demo](https://shahdelgendy16.github.io/e-commerce/)
 - **[Dashboard](https://github.com/ShahdElgendy16/Dashboard)** — React admin dashboard built with Vite and Material UI. [Live Demo](https://shahdelgendy16.github.io/Dashboard/)
 - **[Chef Recipes](https://github.com/ShahdElgendy16/Chef_recipes)** — Laravel recipe management app. [Live Demo](https://chef-recipes-shahd.vercel.app/)
