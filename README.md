@@ -26,6 +26,6 @@
 - **Web Development using React JS** — Information Technology Institute (ITI), 144 hours, Aug – Sep 2026
 - **Business English Track, Round 2** — Berlitz Egypt · MCIT / DEPI, Nov 2024 – May 2025
 - **Freelancing Basics** — Mahara-Tech, Aug 2026
-- **Laravel Certificate** — credential listed on [LinkedIn](https://www.linkedin.com/in/shahd-elgendy)
+- **Full Stack Web Development Using PHP** — Information Technology Institute (ITI), 126 hours (Laravel, PHP, MySQL, Client-Side), Jul – Aug 2025
 
 Certificate images are in the [portfolio certificates section](https://shahdelgendy16.github.io/#certificates).
